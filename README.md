@@ -57,18 +57,9 @@ O que mais me interessa é o que vem antes e depois do código: entender o produ
 
 </details>
 
-<details>
-<summary><b>Como penso sobre IA</b></summary>
-<br>
-
-Uso muito no dia a dia, mas como ferramenta, com senso crítico.
-
-- A resposta só é boa quando o contexto e o requisito são claros
-- Quem decide a arquitetura é quem entende o produto e as regras
-- Domínio bem modelado (DDD) e código padronizado ajudam as pessoas e a IA
-- Ela erra: nada entra sem revisão
-
-</details>
+<p align="center">
+  <img src="./ia.svg" width="100%" alt="Como penso sobre IA: ferramenta, com senso crítico. Produto e regras, requisito claro, IA acelera, revisão crítica, código que dura. Quem decide a arquitetura é quem entende o produto e as regras.">
+</p>
 
 <details>
 <summary><b>Projetos e comunidade</b></summary>
