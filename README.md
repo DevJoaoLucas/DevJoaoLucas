@@ -2,9 +2,11 @@
   <img src="./banner.svg" alt="João Lucas Mendonça, desenvolvedor full stack pleno em Manaus" width="100%">
 </p>
 
-Comecei como aprendiz no estoque, passei por fiscal, compras e sistemas, entrei em uma empresa de tecnologia pelo suporte e, no primeiro mês, já estava no desenvolvimento.
+### Onde estou hoje
 
-Hoje o que mais me interessa é o que vem antes e depois do código: entender o produto, desenhar a solução e deixar um padrão que o próximo desenvolvedor consiga manter sem sofrimento.
+Sou **Desenvolvedor Full Stack Pleno na PRODAM-AM** (via Ilha Service), no Departamento de Sistemas de Educação. Meu foco principal é o SIGEAM 2.0, sistema de gestão educacional em desenvolvimento para a rede estadual do Amazonas.
+
+O que mais me interessa é o que vem antes e depois do código: entender o produto, desenhar a solução e deixar um padrão que o próximo desenvolvedor consiga manter sem sofrimento.
 
 *Clique em um tema para abrir.*
 
@@ -12,24 +14,25 @@ Hoje o que mais me interessa é o que vem antes e depois do código: entender o 
 <summary><b>Minha trajetória</b></summary>
 <br>
 
-```text
-* (HEAD -> main)  mar/2025 - hoje      PRODAM-AM, via Ilha Service
-|     feat:  Full Stack Pleno em sistemas de gestão educacional
-|     feat:  coautor do SIGEAM 2.0 (em desenvolvimento), registrado no INPI
-|     chore: revisão de código, padronização técnica, CI/CD e deploy
-|
-*                 jun/2023 - mar/2025  Patrimônio Tecnologia
-|     feat:  ERP em C#/.NET, integrações e ETL com SQL, Python e JavaScript
-|     feat:  dashboards em Power BI (DAX, Power Query) e relatórios SSRS
-|     perf:  otimização de consultas em SQL Server
-|     merge: suporte -> desenvolvimento já no primeiro mês
-|
-| *               jun/2022 - jun/2024  voluntariado: Campeonato Baixada - AM
-|/      ops:   infraestrutura, banco local e biometria facial em dia de jogo
-|
-*                 mai/2021 - jun/2023  Norte Auto Peças
-      init:  aprendiz no estoque, depois fiscal, compras e sistemas
-```
+**2025 até hoje | PRODAM-AM** · Desenvolvedor Full Stack Pleno
+
+- Construo sistemas de educação, da parte que o usuário vê até as regras e os dados
+- Sou um dos autores do SIGEAM 2.0, com registro no INPI
+- Reviso código da equipe, ajudo a definir padrões e a automatizar as entregas
+
+**2023 a 2025 | Patrimônio Tecnologia** · Desenvolvedor de software
+
+- Sistemas de gestão empresarial (ERP) e integração de dados entre eles
+- Painéis e relatórios para apoiar decisões
+- Entrei pelo suporte e, no primeiro mês, passei para o desenvolvimento
+
+**2021 a 2023 | Norte Auto Peças** · De aprendiz a compras e sistemas
+
+- Comecei no estoque e passei pelas áreas fiscal, de compras e de sistemas
+
+**2022 a 2024 | Voluntariado** · Campeonato Baixada Fluminense - AM
+
+- Estrutura técnica e identificação de atletas por biometria facial nos dias de jogo
 
 </details>
 
