@@ -17,7 +17,7 @@ O que mais me interessa é o que vem antes e depois do código: entender o produ
 **2025 até hoje | PRODAM-AM** · Desenvolvedor Full Stack Pleno
 
 - Construo sistemas de educação, da parte que o usuário vê até as regras e os dados
-- Sou um dos autores do SIGEAM 2.0, com registro no INPI
+- Sou um dos autores do SIGEAM 2.0, **software registrado no INPI** (BR512025004389-9)
 - Reviso código da equipe, ajudo a definir padrões e a automatizar as entregas
 
 **2023 a 2025 | Patrimônio Tecnologia** · Desenvolvedor de software
@@ -37,35 +37,6 @@ O que mais me interessa é o que vem antes e depois do código: entender o produ
 </details>
 
 <details>
-<summary><b>Como penso sobre IA</b></summary>
-<br>
-
-Uso IA de forma extensiva no desenvolvimento. Para mim, programar passou a incluir isso, e dominar a ferramenta faz parte do ofício.
-
-1. **Contexto antes do prompt.** Produto, domínio e regras de negócio vêm primeiro.
-2. **Domínio bem modelado.** DDD ajuda as pessoas e a IA a falarem a mesma língua.
-3. **Requisito claro, resultado melhor.** Pedido vago gera código vago.
-4. **A IA acelera, a arquitetura é decisão de quem entende o todo.**
-5. **Nada entra sem revisão.** O que fica precisa ser limpo, padronizado e fácil de manter.
-
-```text
-produto + contexto + regras  ->  requisitos claros  ->  IA  ->  revisão humana  ->  código que dura
-```
-
-</details>
-
-<details>
-<summary><b>No que eu foco</b></summary>
-<br>
-
-- **Arquitetura de sistemas:** microsserviços, integrações e mensageria
-- **Padronização:** componentes, convenções e revisão de código
-- **Código limpo:** manutenção fácil vale mais que esperteza
-- **Ponta a ponta:** do requisito ao deploy
-
-</details>
-
-<details>
 <summary><b>Tecnologias</b></summary>
 <br>
 
@@ -73,22 +44,29 @@ produto + contexto + regras  ->  requisitos claros  ->  IA  ->  revisão humana 
 |---|---|
 | Linguagens | `PHP` `TypeScript` `JavaScript` `Java` `C#` `Python` `SQL` `PL/SQL` |
 | Frameworks | `Symfony` `Laravel` `Vue.js 3` `Spring Boot` `.NET` |
-| Arquitetura | `DDD` `Microsserviços` `APIs REST` `Clean Code` |
-| Mensageria e acesso | `RabbitMQ` `Padrão Outbox` `Keycloak` |
+| Arquitetura | `DDD` `Microsserviços` `APIs REST` `RabbitMQ` `Padrão Outbox` `Keycloak` `Clean Code` |
 | Dados | `Oracle` `SQL Server` `MySQL` `Power BI` |
 | DevOps | `Docker` `Git` `GitLab` `CI/CD` |
 | Também já usei | `ETL` `Reporting Services` `Power Apps` |
 
+**Desafios de lógica**
+
+<a href="https://leetcode.com/u/joaolucasdev/">
+  <img src="https://leetcard.jacoblin.cool/joaolucasdev?theme=dark&amp;hide=ranking&amp;animation=false" alt="Estatísticas de João Mendonça no LeetCode">
+</a>
+
 </details>
 
 <details>
-<summary><b>Conquistas</b></summary>
+<summary><b>Como penso sobre IA</b></summary>
 <br>
 
-- **Autor registrado:** coautoria de software com registro no INPI
-- **Desafios de lógica:** 134 problemas no [LeetCode](https://leetcode.com/u/joaolucasdev/), 62 deles *hard* e 27 de programação dinâmica (dez/2026)
-- **Evolução rápida:** do suporte ao desenvolvimento em um mês
-- **Suporte em tempo real:** biometria facial funcionando em dia de jogo
+Uso muito no dia a dia, mas como ferramenta, com senso crítico.
+
+- A resposta só é boa quando o contexto e o requisito são claros
+- Quem decide a arquitetura é quem entende o produto e as regras
+- Domínio bem modelado (DDD) e código padronizado ajudam as pessoas e a IA
+- Ela erra: nada entra sem revisão
 
 </details>
 
@@ -104,15 +82,16 @@ produto + contexto + regras  ->  requisitos claros  ->  IA  ->  revisão humana 
 </details>
 
 <details>
-<summary><b>Cursos</b></summary>
+<summary><b>Formação e cursos</b></summary>
 <br>
 
-- Arquitetura de Software: LinkedIn Learning
-- Linguagem PHP (40h): IFSUL
-- Desenvolvimento Backend com PHP e Oracle PL/SQL: IFRS
-- Programação .NET Avançado e Programação Web Avançado: IFMG
-- Java: FIAP e IFMG
-- SCRUM e PMBOK: IFRS
+**Engenharia de Software**, Anhanguera (2023 a 2026)
+
+- **Arquitetura:** Arquitetura de Software (LinkedIn Learning), Engenharia de Software (FIAP), Projeto de Sistemas Web (IFRS)
+- **Back-end e dados:** Java (FIAP), PHP 40h (IFSUL), Backend PHP (IFRS), Oracle PL/SQL (IFRS)
+- **IA:** GitHub Copilot (Microsoft), IA Generativa (Microsoft), Engenharia de Prompt (Apolitical)
+
+[Demais certificados no LinkedIn](https://www.linkedin.com/in/joaoldev/details/certifications/)
 
 </details>
 
