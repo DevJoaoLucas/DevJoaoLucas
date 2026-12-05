@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="350" viewBox="0 0 840 350" role="img" aria-label="Como penso sobre IA: IA como ferramenta, com senso crítico. Contexto e requisito claros; arquitetura decidida por quem entende o produto e as regras; DDD e código padronizado; nada entra sem revisão.">
+<defs><linearGradient id="cor" gradientUnits="userSpaceOnUse" x1="60" y1="0" x2="780" y2="0">
+<stop offset="0" stop-color="#3ddc97"/><stop offset="0.5" stop-color="#4cc9f0"/><stop offset="1" stop-color="#a78bfa"/></linearGradient></defs>
+<style>
+text { font-family: -apple-system, "Segoe UI", Helvetica, Arial, "Liberation Sans", sans-serif; }
+.ponto { animation: correr 4.5s linear infinite; }
+.pulso { animation: pulsar 2.4s ease-in-out infinite; }
+@keyframes correr { from { transform: translateX(0); } to { transform: translateX(650px); } }
+@keyframes pulsar { 50% { stroke-opacity: .25; } }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; } .capa, .ponto { display: none; } }
+</style>
+<rect x="1" y="1" width="838" height="348" rx="12" fill="#0d1117" stroke="#30363d" stroke-width="2"/>
+<text x="420" y="46" font-size="15" fill="#8b949e" text-anchor="middle" letter-spacing="3">COMO PENSO SOBRE IA</text>
+<text x="420" y="88" font-size="30" fill="url(#cor)" text-anchor="middle" font-weight="700">IA como ferramenta, com senso crítico.</text>
+<line x1="98" y1="176" x2="742" y2="176" stroke="#30363d" stroke-width="3"/>
+<circle class="ponto" cx="95" cy="176" r="6" fill="#4cc9f0"/>
+<rect  x="30" y="132" width="136" height="88" rx="10" fill="#161b22" stroke="#3ddc97" stroke-width="2"/>
+<text x="98" y="170" font-size="19" fill="#e6edf3" text-anchor="middle" font-weight="700">Produto</text>
+<text x="98" y="196" font-size="19" fill="#e6edf3" text-anchor="middle">e regras</text>
+<text x="98" y="242" font-size="14" fill="#3ddc97" text-anchor="middle">eu</text>
+<rect  x="191" y="132" width="136" height="88" rx="10" fill="#161b22" stroke="#3ddc97" stroke-width="2"/>
+<text x="259" y="170" font-size="19" fill="#e6edf3" text-anchor="middle" font-weight="700">Requisito</text>
+<text x="259" y="196" font-size="19" fill="#e6edf3" text-anchor="middle">claro</text>
+<text x="259" y="242" font-size="14" fill="#3ddc97" text-anchor="middle">eu</text>
+<rect class="pulso" x="352" y="132" width="136" height="88" rx="10" fill="#161b22" stroke="#a78bfa" stroke-width="2"/>
+<text x="420" y="170" font-size="19" fill="#e6edf3" text-anchor="middle" font-weight="700">IA</text>
+<text x="420" y="196" font-size="19" fill="#e6edf3" text-anchor="middle">acelera</text>
+<text x="420" y="242" font-size="14" fill="#a78bfa" text-anchor="middle">ferramenta</text>
+<rect  x="513" y="132" width="136" height="88" rx="10" fill="#161b22" stroke="#3ddc97" stroke-width="2"/>
+<text x="581" y="170" font-size="19" fill="#e6edf3" text-anchor="middle" font-weight="700">Revisão</text>
+<text x="581" y="196" font-size="19" fill="#e6edf3" text-anchor="middle">crítica</text>
+<text x="581" y="242" font-size="14" fill="#3ddc97" text-anchor="middle">eu</text>
+<rect  x="674" y="132" width="136" height="88" rx="10" fill="#161b22" stroke="#4cc9f0" stroke-width="2"/>
+<text x="742" y="170" font-size="19" fill="#e6edf3" text-anchor="middle" font-weight="700">Código</text>
+<text x="742" y="196" font-size="19" fill="#e6edf3" text-anchor="middle">que dura</text>
+<text x="742" y="242" font-size="14" fill="#4cc9f0" text-anchor="middle">resultado</text>
+<text x="420" y="292" font-size="19" fill="#e6edf3" text-anchor="middle">Quem decide a arquitetura é quem entende o produto e as regras.</text>
+<text x="420" y="322" font-size="17" fill="#8b949e" text-anchor="middle">DDD e padrão de código ajudam as pessoas e a IA. Ela erra: eu reviso.</text>
+</svg>
