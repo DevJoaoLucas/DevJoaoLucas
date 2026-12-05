@@ -11,8 +11,7 @@ O que mais me interessa é o que vem antes e depois do código: entender o produ
 *Clique em um tema para abrir.*
 
 <details open>
-<summary><b>Minha trajetória</b></summary>
-<br>
+<summary><strong>Minha trajetória</strong></summary>
 
 **2025 até hoje | PRODAM-AM** · Desenvolvedor Full Stack Pleno
 
@@ -37,8 +36,7 @@ O que mais me interessa é o que vem antes e depois do código: entender o produ
 </details>
 
 <details>
-<summary><b>Tecnologias</b></summary>
-<br>
+<summary><strong>Tecnologias</strong></summary>
 
 | Área | Tecnologias |
 |---|---|
@@ -62,8 +60,7 @@ O que mais me interessa é o que vem antes e depois do código: entender o produ
 </p>
 
 <details>
-<summary><b>Projetos e comunidade</b></summary>
-<br>
+<summary><strong>Projetos e comunidade</strong></summary>
 
 - **Campeonato Baixada - AM:** da operação em dia de jogo nasceu a ideia de uma plataforma web multi-campeonato
 - **Comunidade:** estive na 1ª edição do PHP Caboclo, da PHP Manaus
@@ -73,8 +70,7 @@ O que mais me interessa é o que vem antes e depois do código: entender o produ
 </details>
 
 <details>
-<summary><b>Formação e cursos</b></summary>
-<br>
+<summary><strong>Formação e cursos</strong></summary>
 
 **Engenharia de Software**, Anhanguera (2023 a 2026)
 
@@ -87,17 +83,18 @@ O que mais me interessa é o que vem antes e depois do código: entender o produ
 </details>
 
 <details>
-<summary><b>Eu em código</b></summary>
-<br>
+<summary><strong>Eu em código</strong></summary>
 
 ```php
 <?php
 
-final class JoaoMendonca extends Desenvolvedor
+declare(strict_types=1);
+
+final class JoaoMendonca implements Desenvolvedor
 {
-    public string $cargo = 'Full Stack Pleno';
-    public string $base  = 'Manaus, Amazonas';
-    public string $curso = 'Engenharia de Software (2023-2026)';
+    public const string CARGO = 'Full Stack Pleno';
+    public const string BASE = 'Manaus, Amazonas';
+    public const string FORMACAO = 'Engenharia de Software (2023-2026)';
 
     public function especialidades(): array
     {
@@ -109,7 +106,7 @@ final class JoaoMendonca extends Desenvolvedor
         return ['arquitetura de sistemas', 'padronização de código', 'manutenibilidade'];
     }
 
-    public function comoTrabalho(): string
+    public function formaDeTrabalhar(): string
     {
         return 'Código limpo, revisão crítica e IA como copiloto, não como piloto.';
     }
