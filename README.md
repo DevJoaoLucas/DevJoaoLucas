@@ -4,7 +4,12 @@
 
 ### Onde estou hoje
 
-Sou **Desenvolvedor Full Stack Pleno na PRODAM-AM** (via Ilha Service), no Departamento de Sistemas de Educação. Meu foco principal é o SIGEAM 2.0, sistema de gestão educacional em desenvolvimento para a rede estadual do Amazonas.
+Sou **Desenvolvedor Full Stack Pleno na PRODAM-AM** (via Ilha Service), no Departamento de Sistemas de Educação (DPEDU).
+
+> [!NOTE]
+> **Sobre a atividade deste perfil**
+>
+> Meu trabalho no dia a dia é em código fechado, em repositórios corporativos, e por isso não aparece aqui. Este perfil reúne projetos pessoais e acadêmicos, que mantenho nas horas livres. Minha experiência profissional está detalhada no [LinkedIn](https://www.linkedin.com/in/joaoldev).
 
 O que mais me interessa é o que vem antes e depois do código: entender o produto, desenhar a solução e deixar um padrão que o próximo desenvolvedor consiga manter sem sofrimento.
 
@@ -42,7 +47,7 @@ O que mais me interessa é o que vem antes e depois do código: entender o produ
 |---|---|
 | Linguagens | `PHP` `TypeScript` `JavaScript` `Java` `C#` `Python` `SQL` `PL/SQL` |
 | Frameworks | `Symfony` `Laravel` `Vue.js 3` `Spring Boot` `.NET` |
-| Arquitetura | `DDD` `Microsserviços` `APIs REST` `RabbitMQ` `Padrão Outbox` `Keycloak` `Clean Code` |
+| Conceitos e ferramentas | `DDD` `Microsserviços` `APIs REST` `RabbitMQ` `Padrão Outbox` `Keycloak` `Clean Code` |
 | Dados | `Oracle` `SQL Server` `MySQL` `Power BI` |
 | DevOps | `Docker` `Git` `GitLab` `CI/CD` |
 | Também já usei | `ETL` `Reporting Services` `Power Apps` |
